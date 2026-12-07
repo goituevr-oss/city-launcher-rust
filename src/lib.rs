@@ -164,7 +164,7 @@ impl eframe::App for CityLauncherApp {
 
 #[cfg(target_os = "android")]
 #[no_mangle]
-fn android_main(app: eframe::egui_winit::winit::platform::android::activity::AndroidApp) {
+fn android_main(app: winit::platform::android::activity::AndroidApp) {
     let mut options = eframe::NativeOptions::default();
     options.android_app = Some(app);
     let _ = eframe::run_native(
