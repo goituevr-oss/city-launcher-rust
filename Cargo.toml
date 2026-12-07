@@ -1,0 +1,19 @@
+[package]
+name = "city_launcher"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "city_launcher"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow", "android-native-activity"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[package.metadata.android]
+package = "com.universal.citylauncher"
+apk_name = "UniversalCityLauncher"
+target_sdk_version = 34
+min_sdk_version = 24
